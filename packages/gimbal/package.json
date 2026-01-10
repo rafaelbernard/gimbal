@@ -84,7 +84,7 @@
     "get-port": "5.0.0",
     "globby": "10.0.1",
     "gzip-size": "5.1.1",
-    "js-yaml": "3.13.1",
+    "js-yaml": "4.1.1",
     "lighthouse": "5.5.0",
     "marked": "0.7.0",
     "minimatch": "3.0.4",
